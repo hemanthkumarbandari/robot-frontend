@@ -1,0 +1,308 @@
+/* Site shell: header stack + main content */
+.site-shell-header {
+  width: 100%;
+  position: relative;
+  z-index: 10000;
+}
+
+#main-content {
+  width: 100%;
+  min-height: 40vh;
+}
+
+body.oli-nav-fixed #main-content {
+  padding-top: 62px;
+}
+
+/* Top header row */
+#topheader .col-md-12 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  min-height: 42px;
+}
+
+#topheader .iso {
+  flex: 0 0 auto;
+}
+
+#topheader .contact {
+  flex: 1 1 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+
+#topheader .user_login {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+#topheader .user_login h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Main navbar – desktop (float layout like live site) */
+@media (min-width: 992px) {
+  #myHeader .navbar {
+    position: relative;
+    margin-bottom: 0;
+    padding: 0;
+    min-height: 0;
+  }
+
+  #myHeader .navbar::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  #myHeader .navbar-header {
+    float: left;
+    padding: 10px 0 0 10px;
+  }
+
+  #myHeader .navbar-toggle {
+    display: none !important;
+  }
+
+  #myHeader .logo-img-class {
+    width: 248px;
+    height: auto;
+    padding: 6px 0 0 0;
+    float: left;
+  }
+
+  #myHeader .logo-img-class img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 50px;
+  }
+
+  #myHeader .navbar-collapse,
+  #myHeader .navbar-collapse.collapse {
+    display: block !important;
+    float: right;
+    width: auto;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 0 0 10px;
+    border-top: 0;
+    box-shadow: none;
+  }
+
+  #myHeader .outside_nav {
+    float: left;
+    display: block;
+    width: auto;
+    margin: 0;
+    left: 0 !important;
+    white-space: nowrap;
+  }
+
+  #myHeader .outside_nav > li {
+    float: left;
+    position: relative;
+    display: inline-block;
+  }
+
+  #myHeader .extra_menu {
+    display: none !important;
+  }
+
+  #myHeader .innersite_nav {
+    display: none !important;
+  }
+
+  #myHeader .dropdown-toggle {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 22px 3px 22px 4px;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2d3133;
+    cursor: pointer;
+    float: left;
+    line-height: 1.2;
+  }
+
+  #myHeader .dropdown-toggle:focus {
+    outline: none;
+  }
+
+  #myHeader .nav-link > a,
+  #myHeader .outside_nav > li.nav-link > a {
+    padding: 22px 3px 22px 4px;
+    display: inline-block;
+    float: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2d3133;
+  }
+
+  #myHeader.is-sticky {
+    background: #fff !important;
+  }
+}
+
+/* Sticky / fixed navbar */
+#myHeader.is-sticky {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10001;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Service & category page sections */
+.oli-page-sections {
+  clear: both;
+  width: 100%;
+  overflow: hidden;
+}
+
+.oli-page-sections::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.oli-page-section-html {
+  clear: both;
+  width: 100%;
+}
+
+.oli-service-preamble {
+  clear: both;
+  width: 100%;
+}
+
+/* Legacy typo: <dv class="consumer_box"> */
+dv.consumer_box,
+.consumer_box {
+  display: block;
+  width: 100%;
+  clear: both;
+}
+
+/* Why Us hexagon grid on service pages */
+#whyUs .tab_why_us {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 20px;
+  width: 100%;
+}
+
+#whyUs .tab_why_us_div {
+  display: flex;
+  justify-content: center;
+}
+
+#whyUs .hexagon_box {
+  position: relative;
+  left: auto;
+  margin: 0 auto;
+}
+
+#whyUs .hexagon i img {
+  max-width: 48px;
+  height: auto;
+}
+
+/* Associated with / partner logos */
+.associated_with_awarded_by .awab_one_inner,
+.associated_with_awarded_by2 .awab_one_inner2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.associated_with_awarded_by .awaboi_block img,
+.associated_with_awarded_by2 .awaboi_block img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Category hub pages */
+.oli-category-page .oli-category-hero .container,
+.oli-category-page .srvc-space .container {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.oli-inner-page .container {
+  max-width: 1170px;
+}
+
+.oli-inner-page-title {
+  padding: 32px 15px 8px;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.oli-inner-page-title h1 {
+  margin: 0;
+  text-align: center;
+}
+
+/* Banner + forms on service pages */
+.oli-service-page .banner .container,
+.oli-service-page .block_padding .container {
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.oli-service-page .banner img,
+.oli-service-page .banner .img-fluid {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Remove placeholder styling when real images load */
+.oli-img-placeholder-box {
+  display: none !important;
+}
+
+@media (max-width: 991px) {
+  #topheader .contact {
+    width: 100%;
+  }
+
+  #myHeader .navbar-toggle {
+    display: block !important;
+    margin-top: 8px;
+  }
+
+  #myHeader .logo-img-class {
+    max-width: 180px;
+  }
+}
+
+@media (max-width: 767px) {
+  #whyUs .tab_why_us {
+    grid-template-columns: 1fr;
+  }
+
+  .associated_with_awarded_by .awab_one_inner,
+  .associated_with_awarded_by2 .awab_one_inner2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}

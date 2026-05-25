@@ -1,0 +1,459 @@
+/**
+ * Site-wide UI alignment – loads last; fixes globals vs legacy conflicts.
+ */
+
+/* ── Shell: block flow instead of float stacking ── */
+.site-shell-header,
+#main-content {
+  float: none;
+  display: block;
+  width: 100%;
+}
+
+.site-shell-header::after,
+#main-content::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* ── Restore Bootstrap grid (globals had forced flex on .row) ── */
+#main-content .row,
+.oli-service-page .row,
+.oli-inner-page .row,
+.footer .row,
+#topheader .row {
+  display: block;
+  box-sizing: border-box;
+}
+
+#main-content .row::before,
+#main-content .row::after,
+.oli-service-page .row::before,
+.oli-service-page .row::after {
+  display: table;
+  content: " ";
+}
+
+#main-content .row::after,
+.oli-service-page .row::after {
+  clear: both;
+}
+
+/* Home hero keeps zero row margins */
+.home_section_saurabh_shukla .row,
+.home_row_block,
+.new_block_container > .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* ── Unified containers (all_scond zeroed padding) ── */
+#main-content .container,
+.oli-service-page .container,
+.oli-inner-page .container,
+.oli-category-page .container,
+.oli-public-page .container,
+.site-shell-header .container {
+  width: 100%;
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+  box-sizing: border-box;
+}
+
+.container-fluid {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* ── Bootstrap columns (float grid restored via block .row) ── */
+#main-content [class*="col-"],
+.oli-service-page [class*="col-"],
+.oli-inner-page [class*="col-"] {
+  position: relative;
+  min-height: 1px;
+  box-sizing: border-box;
+}
+
+/* ── Top header ── */
+#topheader {
+  background-color: #121f2f !important;
+  padding: 0;
+}
+
+#topheader .pull-left {
+  float: left;
+}
+
+#topheader .pull-right {
+  float: right;
+}
+
+#topheader .col-md-12::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+#topheader a,
+#topheader .user_login h4 a {
+  color: #fff;
+}
+
+/* ── Section headings (legacy sets white on some) ── */
+.oli-service-page .benifts-heading,
+.oli-inner-page .benifts-heading,
+.oli-category-page .benifts-heading,
+#main-content .benifts-heading.oli-heading-dark,
+.oli-section-heading {
+  color: #000 !important;
+}
+
+.oli-section-heading {
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+.oli-category-hero-desc {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 24px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ── Page sections ── */
+.oli-page-sections,
+.oli-page-section,
+.oli-page-section-html,
+.oli-service-preamble,
+.oli-service-body {
+  width: 100%;
+  clear: both;
+}
+
+.oli-page-section::after,
+.oli-service-body::after,
+.block_padding::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.block_padding {
+  padding: 40px 0;
+  clear: both;
+}
+
+.srvc-space {
+  clear: both;
+  width: 100%;
+}
+
+/* ── CMS HTML content alignment ── */
+.oli-service-body img,
+.oli-page-section-html img,
+.oli-service-preamble img {
+  max-width: 100%;
+  height: auto;
+}
+
+.oli-service-body .container,
+.oli-page-section-html .container {
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Fix common invalid nesting: row wrapping container */
+.oli-service-body > .row > .container,
+.oli-page-section-html > .row > .container {
+  width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* ── Contact / enquiry forms ── */
+#contact {
+  width: 100%;
+  clear: both;
+}
+
+#contact .row {
+  display: block;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+#contact .row::after {
+  clear: both;
+}
+
+#contact [class*="col-"] {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+#contact label,
+#contact .lable_custom,
+#contact h3,
+#contact h4 {
+  display: block;
+  text-align: left;
+  color: #333;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact input[type="tel"],
+#contact input[type="url"],
+#contact input[type="number"],
+#contact input[type="password"],
+#contact select,
+#contact textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  background: #fff;
+  margin: 0 0 12px;
+  padding: 11px 10px;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: Roboto, "Open Sans", Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+#contact input:focus,
+#contact select:focus,
+#contact textarea:focus {
+  border-color: #4caf50;
+  outline: none;
+  box-shadow: none;
+}
+
+#contact input[type="submit"],
+#contact input[type="button"],
+#contact button[type="submit"],
+#contact button[type="button"] {
+  width: 100% !important;
+  margin: 8px 0 5px !important;
+}
+
+#contact fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 16px;
+  min-width: 0;
+}
+
+#contact .form-group,
+#contact .form-control {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.modal-form2 .form-control,
+.fic_common_modal .form-control {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* ── Navbar: prevent 100vh collapse on tablet/desktop ── */
+@media (min-width: 992px) {
+  #myHeader .navbar-collapse {
+    height: auto !important;
+    max-height: none !important;
+    padding-bottom: 0 !important;
+  }
+}
+
+/* ── Footer alignment ── */
+.footer .footer_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 20px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.footer .footer_grid_block {
+  min-width: 0;
+}
+
+.footer .row::after {
+  clear: both;
+}
+
+@media (max-width: 800px) {
+  .footer .footer_grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Public / utility pages ── */
+.oli-public-page {
+  min-height: 50vh;
+  padding: 80px 15px;
+  text-align: center;
+  clear: both;
+}
+
+.oli-public-page h1 {
+  color: #215585;
+  margin: 0 0 12px;
+}
+
+.oli-public-page p {
+  color: #666;
+  margin: 12px 0 0;
+}
+
+.oli-public-page .oli-public-action {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 10px 24px;
+  background: #215585;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.route-loading {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #215585;
+  font-weight: 600;
+}
+
+/* ── Pull floats (legacy CMS) ── */
+.pull-left {
+  float: left !important;
+}
+
+.pull-right {
+  float: right !important;
+}
+
+.clearfix::after,
+.clearfix::before {
+  display: table;
+  content: " ";
+}
+
+.clearfix::after {
+  clear: both;
+}
+
+/* ── Banner blocks on service pages ── */
+.oli-service-page .banner,
+.oli-banner-section {
+  width: 100%;
+  clear: both;
+  overflow: hidden;
+}
+
+.oli-service-page .banner .row,
+.oli-service-page #banner .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* ── FAQ / accordion spacing ── */
+.accordaion-main-div,
+.accordion-cus-head {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ── Chat widget above sticky footer elements ── */
+.oli-chat-widget {
+  z-index: 9998;
+}
+
+/* ── Home page section spacing ── */
+.oli-home-services {
+  margin: 10px 0;
+}
+
+.oli-home-services > .container {
+  padding-top: 0;
+}
+
+.home_section_saurabh_shukla .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* ── Category / service card grids ── */
+.oli-category-grid .flat-imagebox.services-grid,
+.flat-imagebox.services-grid {
+  margin-bottom: 20px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.oli-category-grid .flat-imagebox-inner,
+.oli-category-grid .flat-imagebox-header,
+.oli-category-grid .flat-imagebox-content {
+  text-align: center;
+}
+
+.oli-category-grid .flat-imagebox-title a {
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.block_heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title-content {
+  text-align: center;
+  margin-bottom: 34px;
+  color: #444;
+}
+
+/* ── CTA / help blocks ── */
+.help {
+  clear: both;
+  width: 100%;
+}
+
+/* ── Legacy float utilities in main content ── */
+#main-content .pull-left,
+.oli-service-page .pull-left {
+  float: left;
+}
+
+#main-content .pull-right,
+.oli-service-page .pull-right {
+  float: right;
+}
+
+/* CMS sections inside page sections */
+.oli-page-section-html.oli-cms-content {
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+  box-sizing: border-box;
+}

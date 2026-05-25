@@ -1,0 +1,492 @@
+{
+  "total": 97,
+  "ok": 97,
+  "fail": 0,
+  "pages": [
+    {
+      "path": "/about/",
+      "slug": "about",
+      "title": "Advanced AI-Driven Platform for Startup & Corporate Services"
+    },
+    {
+      "path": "/contact/",
+      "slug": "contact",
+      "title": "Need Help? Contact Our Experts | Robo Online"
+    },
+    {
+      "path": "/blogs/",
+      "slug": "blogs",
+      "title": "Robo Online | Blogs"
+    },
+    {
+      "path": "/news/",
+      "slug": "news",
+      "title": "Robo Online | News"
+    },
+    {
+      "path": "/press-release/",
+      "slug": "press-release",
+      "title": "Robo Online | Press Release"
+    },
+    {
+      "path": "/policy/refund-policy/",
+      "slug": "policy__refund-policy",
+      "title": "Refund Policy | Robo Online"
+    },
+    {
+      "path": "/policy/privacy-policy/",
+      "slug": "policy__privacy-policy",
+      "title": "Privacy Policy | Robo Online"
+    },
+    {
+      "path": "/policy/terms-and-conditions/",
+      "slug": "policy__terms-and-conditions",
+      "title": "Refer to Our Terms and Conditions of Service"
+    },
+    {
+      "path": "/services/",
+      "slug": "services",
+      "title": "Online Business Registration & Compliance Services in India"
+    },
+    {
+      "path": "/services/trademark-registration/",
+      "slug": "services__trademark-registration",
+      "title": "Trademark Registration Online Assistance in India"
+    },
+    {
+      "path": "/services/trademark-renewal/",
+      "slug": "services__trademark-renewal",
+      "title": "Apply for Trademark Renewal Online | Robo Online"
+    },
+    {
+      "path": "/services/trademark-objection-reply/",
+      "slug": "services__trademark-objection-reply",
+      "title": "Trademark Objection Reply | Robo Online"
+    },
+    {
+      "path": "/services/trademark-opposition-india/",
+      "slug": "services__trademark-opposition-india",
+      "title": "File Trademark Opposition Online | Robo Online"
+    },
+    {
+      "path": "/services/trademark-assignment/",
+      "slug": "services__trademark-assignment",
+      "title": "Trademark Assignment Agreement and Procedure"
+    },
+    {
+      "path": "/services/logo-design/",
+      "slug": "services__logo-design",
+      "title": "Professional Logo Design & Custom Business Logo Designing Online"
+    },
+    {
+      "path": "/services/series-trademark/",
+      "slug": "services__series-trademark",
+      "title": "What are series trademark Registration - Meaning & Examples"
+    },
+    {
+      "path": "/services/trademark-all/",
+      "slug": "services__trademark-all",
+      "title": "Quick & Easy Trademark Services-Protect Your Brand"
+    },
+    {
+      "path": "/services/online-copyright-registration/",
+      "slug": "services__online-copyright-registration",
+      "title": "Copyright Registration Online | Copyright Application in India"
+    },
+    {
+      "path": "/services/india-patent-search/",
+      "slug": "services__india-patent-search",
+      "title": "How to Do a Indian Patent Search by Robo Online"
+    },
+    {
+      "path": "/services/provisional-patent/",
+      "slug": "services__provisional-patent",
+      "title": "How to File Provisional Patent Online by Robo Online"
+    },
+    {
+      "path": "/services/permanent-patent/",
+      "slug": "services__permanent-patent",
+      "title": "Permanent Patent Registration in India | Robo Online"
+    },
+    {
+      "path": "/services/company-registration/",
+      "slug": "services__company-registration",
+      "title": "Easy Company Registration Online in India- Robo Online"
+    },
+    {
+      "path": "/services/company-registration-all/",
+      "slug": "services__company-registration-all",
+      "title": "Swift Company Registration-Hassle-Free & Compliant"
+    },
+    {
+      "path": "/services/company-registration/private-company-registration/",
+      "slug": "services__company-registration__private-company-registration",
+      "title": "Private Limited (Pvt Ltd) Company Registration | Process & Fees"
+    },
+    {
+      "path": "/services/company-registration/llp-partnership/",
+      "slug": "services__company-registration__llp-partnership",
+      "title": "Professional guidance from experts"
+    },
+    {
+      "path": "/services/company-registration/one-person-company-registration/",
+      "slug": "services__company-registration__one-person-company-registration",
+      "title": "One Person Company Registration | Incorporate OPC Today"
+    },
+    {
+      "path": "/services/company-registration/public-limited-company/",
+      "slug": "services__company-registration__public-limited-company",
+      "title": "Public Limited Company Registration | Robo Online"
+    },
+    {
+      "path": "/services/company-registration/section-8-company-registration/",
+      "slug": "services__company-registration__section-8-company-registration",
+      "title": "Section 8 Company Registration Online | Easy & Quick Process"
+    },
+    {
+      "path": "/services/company-registration/nidhi-company-registration/",
+      "slug": "services__company-registration__nidhi-company-registration",
+      "title": "Nidhi Company Registration Online | Robo Online"
+    },
+    {
+      "path": "/services/company-registration/indian-subsidiary/",
+      "slug": "services__company-registration__indian-subsidiary",
+      "title": "Indian Subsidiary Registration - Robo Online"
+    },
+    {
+      "path": "/services/sole-proprietorship-registration/",
+      "slug": "services__sole-proprietorship-registration",
+      "title": "Sole Proprietorship Firm Registration Online Only Rs. 999"
+    },
+    {
+      "path": "/services/business-registration-license/",
+      "slug": "services__business-registration-license",
+      "title": "Get Your Business Registration License Done in Easy Steps"
+    },
+    {
+      "path": "/services/update-din-dir-3-ekyc-director/",
+      "slug": "services__update-din-dir-3-ekyc-director",
+      "title": "Director DIN e KYC Update | Hassle-Free Online Process"
+    },
+    {
+      "path": "/services/appointment-of-director/",
+      "slug": "services__appointment-of-director",
+      "title": "Appointing a Director is Now Easy with Robo Online"
+    },
+    {
+      "path": "/services/removal-of-director/",
+      "slug": "services__removal-of-director",
+      "title": "Follow the Right Process of Removing a Director from a Company"
+    },
+    {
+      "path": "/services/windingup-closure-private-limited-company/",
+      "slug": "services__windingup-closure-private-limited-company",
+      "title": "Get a Fast Track Closure of Your Company | Robo Online"
+    },
+    {
+      "path": "/services/windingup-closure-llp-company/",
+      "slug": "services__windingup-closure-llp-company",
+      "title": "Online Closing or Winding Up a LLP - Robo Online"
+    },
+    {
+      "path": "/services/increasing-authorized-capital/",
+      "slug": "services__increasing-authorized-capital",
+      "title": "Increase Authorized Capital for Company | Robo Online"
+    },
+    {
+      "path": "/services/registered-office-change-roc/",
+      "slug": "services__registered-office-change-roc",
+      "title": "Change Your Registered Office Address Without Any Hassles"
+    },
+    {
+      "path": "/services/company-name-change/",
+      "slug": "services__company-name-change",
+      "title": "Change Your Company’s Name the Easy Way | Robo Online"
+    },
+    {
+      "path": "/services/moa-amendment-private-limited-company/",
+      "slug": "services__moa-amendment-private-limited-company",
+      "title": "MOA Amendment of Private Limited Company | Robo Online"
+    },
+    {
+      "path": "/services/moa-amendment-public-limited-company/",
+      "slug": "services__moa-amendment-public-limited-company",
+      "title": "Best MOA Amendment Services for Public Limited Company"
+    },
+    {
+      "path": "/services/moa-amendment-section-8-company/",
+      "slug": "services__moa-amendment-section-8-company",
+      "title": "Complete MOA Amendment Assistance for Your Section 8 Company"
+    },
+    {
+      "path": "/services/share-transfer/",
+      "slug": "services__share-transfer",
+      "title": "Transfer The Shares of Your Company Easily | Robo Online"
+    },
+    {
+      "path": "/services/company-compl-opctopvt/",
+      "slug": "services__company-compl-opctopvt",
+      "title": "OPC to Pvt. Ltd. Company Conversion Online"
+    },
+    {
+      "path": "/services/company-compl-pvttopubc/",
+      "slug": "services__company-compl-pvttopubc",
+      "title": "Pvt. Ltd to Public Ltd Company Conversion Online"
+    },
+    {
+      "path": "/services/company-compl-llptopvt/",
+      "slug": "services__company-compl-llptopvt",
+      "title": "LLP to Pvt Ltd Company Conversion Online by Experts"
+    },
+    {
+      "path": "/services/company-compl-windingup-sec8/",
+      "slug": "services__company-compl-windingup-sec8",
+      "title": "Closure of Section 8 Company-Section 8 Winding Up"
+    },
+    {
+      "path": "/services/company-compl-windingup-nidhi/",
+      "slug": "services__company-compl-windingup-nidhi",
+      "title": "Nidhi Winding up Online-Closure of Nidhi Company"
+    },
+    {
+      "path": "/services/company-compl-windingup-subsidiary/",
+      "slug": "services__company-compl-windingup-subsidiary",
+      "title": "Indian Subsidiary Windup Online- Robo Online"
+    },
+    {
+      "path": "/services/iso-certification/",
+      "slug": "services__iso-certification",
+      "title": "Get ISO Certification Online - Fast & Hassle-Free"
+    },
+    {
+      "path": "/services/iso-registration/",
+      "slug": "services__iso-registration",
+      "title": "Get ISO Certificate in Your Budget Quickly"
+    },
+    {
+      "path": "/services/licenses/",
+      "slug": "services__licenses",
+      "title": "Hassle-Free FSSAI, ISO, IEC & Trade License Services"
+    },
+    {
+      "path": "/services/fssai-registration/",
+      "slug": "services__fssai-registration",
+      "title": "Apply for FSSAI Registration and Food License Online Process"
+    },
+    {
+      "path": "/services/fssai-renewal/",
+      "slug": "services__fssai-renewal",
+      "title": "FSSAI Food License Renewal Online | Robo Online"
+    },
+    {
+      "path": "/services/fssai-modification/",
+      "slug": "services__fssai-modification",
+      "title": "Online FSSAI Food License Modification | Robo Online"
+    },
+    {
+      "path": "/services/fssai-annual-return-filing/",
+      "slug": "services__fssai-annual-return-filing",
+      "title": "Online FSSAI Annual Return Filing | Robo Online"
+    },
+    {
+      "path": "/services/online-iec-code-import-export-license/",
+      "slug": "services__online-iec-code-import-export-license",
+      "title": "Import Export Code (IEC Code) License Registration Online"
+    },
+    {
+      "path": "/services/iec-certificate-modification/",
+      "slug": "services__iec-certificate-modification",
+      "title": "Fastest IEC Code Renewal/Update Online | Robo Online"
+    },
+    {
+      "path": "/services/bis-certificate/",
+      "slug": "services__bis-certificate",
+      "title": "BIS Certification Services for Businesses | Robo Online"
+    },
+    {
+      "path": "/services/gst-registration/",
+      "slug": "services__gst-registration",
+      "title": "Get Your GST Registration Online in 3 Days | Robo Online"
+    },
+    {
+      "path": "/services/gst-online/",
+      "slug": "services__gst-online",
+      "title": "GST Compliance | Robo Online"
+    },
+    {
+      "path": "/services/gst-return-filing/",
+      "slug": "services__gst-return-filing",
+      "title": "Easy GST Return Filing Online | Process, Charges & Late Fees"
+    },
+    {
+      "path": "/services/online-gst-nil-return-filing/",
+      "slug": "services__online-gst-nil-return-filing",
+      "title": "GST Nil Return Filing Online | Robo Online"
+    },
+    {
+      "path": "/services/gst-modification/",
+      "slug": "services__gst-modification",
+      "title": "GST Modification | GST Update | Robo Online"
+    },
+    {
+      "path": "/services/gst-cancellation/",
+      "slug": "services__gst-cancellation",
+      "title": "Surrender/Cancel Your GST No. Online | Robo Online"
+    },
+    {
+      "path": "/services/gstr-9-annual-filing/",
+      "slug": "services__gstr-9-annual-filing",
+      "title": "Get Your GSTR 9 Annual Return Filed by Experts Before Due Date"
+    },
+    {
+      "path": "/services/gst-lut-filing/",
+      "slug": "services__gst-lut-filing",
+      "title": "Simple and Secured GST LUT Filing | Robo Online"
+    },
+    {
+      "path": "/services/gst-eway-bill-generation/",
+      "slug": "services__gst-eway-bill-generation",
+      "title": "Generation of GST E-Way Bill for Supply of Services"
+    },
+    {
+      "path": "/services/tax/",
+      "slug": "services__tax",
+      "title": "Authentic Tax & Compliance-Expert Tax Solutions"
+    },
+    {
+      "path": "/services/compliance/",
+      "slug": "services__compliance",
+      "title": "Manage GST, ROC, TDS & ITR on time with expert support."
+    },
+    {
+      "path": "/services/tc/",
+      "slug": "services__tc",
+      "title": "Tax & Compliance Services in India | Robo Online"
+    },
+    {
+      "path": "/services/online-annual-compliance-filing/",
+      "slug": "services__online-annual-compliance-filing",
+      "title": "Annual Compliance Filing Online for Any Types of Company"
+    },
+    {
+      "path": "/services/annual-compliance-bookkeeping/",
+      "slug": "services__annual-compliance-bookkeeping",
+      "title": "Annual Filing Compliance & Bookkeeping Services in India"
+    },
+    {
+      "path": "/services/online-tax-planning-consultancy/",
+      "slug": "services__online-tax-planning-consultancy",
+      "title": "Expert Tax Planning and Consultancy Services"
+    },
+    {
+      "path": "/services/online-bookkeeping-service/",
+      "slug": "services__online-bookkeeping-service",
+      "title": "Online Bookkeeping Services through Robo Online"
+    },
+    {
+      "path": "/services/section-8-company-compliance-filing/",
+      "slug": "services__section-8-company-compliance-filing",
+      "title": "12A Registration | 80G Registration | CSR Registration Services"
+    },
+    {
+      "path": "/services/online-tax-project-report/",
+      "slug": "services__online-tax-project-report",
+      "title": "Project Report Preparation Online- Experienced CA/CS"
+    },
+    {
+      "path": "/services/online-tax-dpt-3/",
+      "slug": "services__online-tax-dpt-3",
+      "title": "DPT-3 Filing Online by Expert"
+    },
+    {
+      "path": "/services/ngo-darpan/",
+      "slug": "services__ngo-darpan",
+      "title": "NGO DARPAN Registration Service- Robo Online"
+    },
+    {
+      "path": "/services/online-tax-jansamarth/",
+      "slug": "services__online-tax-jansamarth",
+      "title": "JanSamarth Registration Online by Rcperts"
+    },
+    {
+      "path": "/services/online-tax-cma/",
+      "slug": "services__online-tax-cma",
+      "title": "Credit Management Analysis or C.M.A. by Expert"
+    },
+    {
+      "path": "/services/online-tax-pfesi-registration/",
+      "slug": "services__online-tax-pfesi-registration",
+      "title": "PF ESIC Registration for Companies Online"
+    },
+    {
+      "path": "/services/online-tax-pfesi-return/",
+      "slug": "services__online-tax-pfesi-return",
+      "title": "PF & ESIC Return Filing Online"
+    },
+    {
+      "path": "/services/consumer-dispute-odr/",
+      "slug": "services__consumer-dispute-odr",
+      "title": "Resolve Consumer Dispute through ODR"
+    },
+    {
+      "path": "/services/consumer-complaint-odr/",
+      "slug": "services__consumer-complaint-odr",
+      "title": "Settle Consumer Disputes through ODR"
+    },
+    {
+      "path": "/services/labour-dispute-odr/",
+      "slug": "services__labour-dispute-odr",
+      "title": "Labour Dispute Support and Workplace Guidance"
+    },
+    {
+      "path": "/services/insurance-claim-dispute-odr/",
+      "slug": "services__insurance-claim-dispute-odr",
+      "title": "Settle Insurance Claim Disputes through ODR"
+    },
+    {
+      "path": "/services/property-dispute/",
+      "slug": "services__property-dispute",
+      "title": "Settle Your Real Estate Disputes Faster through ODR"
+    },
+    {
+      "path": "/services/business-dispute/",
+      "slug": "services__business-dispute",
+      "title": "Settle Business Disputes through ODR | Robo Online"
+    },
+    {
+      "path": "/services/legal/",
+      "slug": "services__legal",
+      "title": "Online Dispute Resolution: Fast & Secure Legal Conflict Solution"
+    },
+    {
+      "path": "/services/legal-dispute-odr/",
+      "slug": "services__legal-dispute-odr",
+      "title": "Settle Disputes Faster with Online Dispute Resolution"
+    },
+    {
+      "path": "/services/online-dispute-resolution/",
+      "slug": "services__online-dispute-resolution",
+      "title": "File Online Dispute Resolution (ODR) in India"
+    },
+    {
+      "path": "/services/hr-compliance/",
+      "slug": "services__hr-compliance",
+      "title": "HR & Payroll Compliance Services | Accurate & Hassle-Free Solutions"
+    },
+    {
+      "path": "/services/virtual-cxo-services/",
+      "slug": "services__virtual-cxo-services",
+      "title": "Virtual CXO Services | On-Demand Executive Leadership"
+    },
+    {
+      "path": "/services/corporate-compliance-governance/",
+      "slug": "services__corporate-compliance-governance",
+      "title": "Corporate Compliance & Governance Services in India"
+    },
+    {
+      "path": "/services/founders-discussion-table/",
+      "slug": "services__founders-discussion-table",
+      "title": "Founders’ Discussion Table | Angel Funding Readiness Room"
+    }
+  ]
+}
