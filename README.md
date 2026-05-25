@@ -39,3 +39,4 @@ npm run fetch-pages
 
 Images are shown as placeholder boxes locally. Replace with assets in `public/images/` as needed.
 "# robot" 
+"# robot-frontend" 
